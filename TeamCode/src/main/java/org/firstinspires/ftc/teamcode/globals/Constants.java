@@ -57,7 +57,7 @@ public class Constants {
     public static double FR_ENCODER_OFFSET = 3.602; // Radians
     public static double FL_ENCODER_OFFSET = 3.753; // Radians
     public static double BL_ENCODER_OFFSET = 2.0; // Radians
-    public static double BR_ENCODER_OFFSET = 1.89; // Radians
+    public static double BR_ENCODER_OFFSET = 1.12; // Radians
 
     public static PIDFCoefficients XY_COEFFICIENTS = new PIDFCoefficients(4.5, 0, 0.4, 0); // Coefficients for inches
     public static PIDFCoefficients HEADING_COEFFICIENTS = new PIDFCoefficients(5, 0, 0.3, 0); // Coefficients for radians
@@ -69,8 +69,8 @@ public class Constants {
     public static double HEADING_MIN_OUTPUT = 2; // Radians/second
 
     // Intake
-    public static double INTAKE_PIVOT_FORWARD = 0.5341;
-    public static double INTAKE_PIVOT_HOLD = 0.49;
+    public static double INTAKE_PIVOT_FORWARD = 0.615;
+    public static double INTAKE_PIVOT_HOLD = 0.5709;
     public static double INTAKE_PIVOT_TRANSFER = INTAKE_PIVOT_FORWARD - 0.02;
 
     public static double INTAKE_FORWARD_SPEED = 1.0;
